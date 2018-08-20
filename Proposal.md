@@ -21,11 +21,11 @@ In RobotRunner, users will be able to:
 
   This app will consist of a single screen with the canvas, game controls and instructions on how to play the game at the bottom of the canvas.
 
-  ![wireframe](wireframe.png)
+  ![wireframe](https://github.com/jechan6/RobotRunner/blob/master/docs/wireframe.png?raw=true)
 
   The canvas will not look exactly like this but since it is very hard to depict how the real game would look like. This is the game that I will be trying to base my game on.
 
-  ![UnicornGame](unicorn.png)
+  ![UnicornGame](https://github.com/jechan6/RobotRunner/blob/master/docs/unicorn.png?raw=true)
 
   ## Implementation Timeline
 
